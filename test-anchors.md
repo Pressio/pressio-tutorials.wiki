@@ -5,12 +5,12 @@
 - [second](#someexpminmax_value)
 
 
-## `some::exp::fill`
+## `Some::Exp::fill`
 
 dfdfdf
 
 
-## `some::exp::min_value`
+## `Some::Exp::min_value`
 
 ddfdfdfdf
 see [this](#someexpfill)
